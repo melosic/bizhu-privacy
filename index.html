@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>《憋住》隐私政策 · Privacy Policy</title>
+<meta name="description" content="《憋住》由 melosic 的工作室开发，本页面说明游戏如何处理用户信息：不收集任何个人身份信息，不申请敏感权限。">
+<style>
+  :root{
+    --ink:#0b0a11; --deep:#12101c; --surf:#191627; --line:#2b2740;
+    --bone:#f2ece4; --gas:#6ee7d8; --mute:#8f8aa6; --sweet:#ffc266;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(900px 620px at 78% -8%, rgba(110,231,216,.16), transparent 62%),
+      radial-gradient(700px 520px at 12% 8%, rgba(255,194,102,.09), transparent 60%),
+      var(--ink);
+    color:var(--bone);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+    line-height:1.78; font-size:16px; -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:56px 22px 90px}
+  header{margin-bottom:38px}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+  .blob{
+    width:52px;height:52px;border-radius:50%;flex:0 0 auto;position:relative;
+    background:radial-gradient(circle at 34% 28%, #b9fff4 0%, var(--gas) 46%, #2f9d93 100%);
+    box-shadow:0 0 0 3px #06050c, 0 0 28px rgba(110,231,216,.55);
+  }
+  .blob::before{
+    content:"";position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);
+    width:60%;height:34%;border-radius:50%;background:var(--bone);
+  }
+  .blob::after{
+    content:"";position:absolute;left:26%;top:30%;width:13%;height:19%;border-radius:50%;
+    background:#08060f;box-shadow:13px 0 0 #08060f;
+  }
+  .brand h1{font-size:19px;margin:0;letter-spacing:2px;font-weight:700}
+  .brand p{margin:2px 0 0;font-size:12px;color:var(--gas);letter-spacing:1px}
+  .doc-title{font-size:30px;line-height:1.35;margin:0 0 10px;letter-spacing:1px}
+  .meta{font-size:12.5px;color:var(--mute);letter-spacing:.4px}
+  .meta b{color:var(--bone);font-weight:600}
+  nav.toc{
+    background:var(--surf);border:1px solid var(--line);border-radius:16px;
+    padding:18px 22px;margin:30px 0 42px;
+  }
+  nav.toc strong{display:block;font-size:12px;color:var(--gas);letter-spacing:2px;margin-bottom:10px}
+  nav.toc ol{margin:0;padding-left:20px;font-size:14px;color:var(--mute)}
+  nav.toc li{margin:3px 0}
+  nav.toc a{color:var(--mute);text-decoration:none;border-bottom:1px solid transparent;transition:.15s}
+  nav.toc a:hover{color:var(--gas);border-bottom-color:rgba(110,231,216,.4)}
+  section{
+    background:linear-gradient(180deg, rgba(25,22,39,.92), rgba(18,16,28,.92));
+    border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px;margin-bottom:16px;
+  }
+  h2{
+    font-size:17.5px;margin:0 0 14px;letter-spacing:.6px;color:var(--bone);
+    display:flex;align-items:center;gap:10px;
+  }
+  h2 .no{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;flex:0 0 auto;border-radius:9px;
+    background:rgba(110,231,216,.14);color:var(--gas);
+    font-size:12.5px;font-weight:700;letter-spacing:0;
+  }
+  p{margin:0 0 12px;color:#d9d4e6}
+  ul{margin:0 0 12px;padding-left:20px}
+  li{margin:5px 0;color:#d9d4e6}
+  li::marker{color:var(--gas)}
+  ol.steps{margin:0 0 12px;padding-left:20px}
+  .no-collect li::marker{content:"✕ ";color:#ff7b7b;font-size:13px}
+  .no-collect{list-style:none;padding-left:2px}
+  .no-collect li{padding-left:20px;position:relative}
+  .no-collect li::before{
+    content:"✕";position:absolute;left:0;top:0;color:#ff7b7b;font-size:13px;
+  }
+  .yes{list-style:none;padding-left:2px}
+  .yes li{padding-left:22px;position:relative}
+  .yes li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--gas);font-weight:700;
+  }
+  strong{color:var(--bone);font-weight:600}
+  .hl{color:var(--sweet);font-weight:600}
+  .note{
+    border-left:3px solid var(--gas);background:rgba(110,231,216,.07);
+    padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 12px;font-size:14.5px;color:#cfc9e0;
+  }
+  a.link{color:var(--gas);text-decoration:none;border-bottom:1px solid rgba(110,231,216,.35)}
+  a.link:hover{border-bottom-color:var(--gas)}
+  footer{
+    margin-top:38px;padding-top:22px;border-top:1px solid var(--line);
+    font-size:12.5px;color:var(--mute);text-align:center;line-height:2
+  }
+  .badge8{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--gas);
+    border:1px solid rgba(110,231,216,.35);border-radius:999px;padding:4px 13px;margin-top:6px;
+  }
+  .badge8 i{font-style:normal;font-weight:700;color:var(--bone)}
+  @media (max-width:520px){
+    .wrap{padding:34px 16px 70px}
+    .doc-title{font-size:24px}
+    section{padding:20px 18px 16px;border-radius:15px}
+    body{font-size:15px}
+  }
+  @media (prefers-color-scheme:light){
+    body{background:var(--ink)}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="blob" aria-hidden="true"></div>
+      <div>
+        <h1>憋 住</h1>
+        <p>HOLD IT IN</p>
+      </div>
+    </div>
+    <h2 class="doc-title" style="display:block;font-size:30px">隐私政策</h2>
+    <div class="meta">
+      最后更新：<b>2026 年 12 月 1 日</b> · 生效日期：<b>2026 年 12 月 1 日</b>
+    </div>
+    <div class="badge8"><i>8+</i> 适龄提示</div>
+  </header>
+
+  <nav class="toc">
+    <strong>目录</strong>
+    <ol>
+      <li><a href="#s1">适用范围</a></li>
+      <li><a href="#s2">我们不收集的信息</a></li>
+      <li><a href="#s3">我们使用的信息</a></li>
+      <li><a href="#s4">第三方服务</a></li>
+      <li><a href="#s5">信息的存储与保护</a></li>
+      <li><a href="#s6">你的权利</a></li>
+      <li><a href="#s7">未成年人保护</a></li>
+      <li><a href="#s8">政策更新</a></li>
+      <li><a href="#s9">联系我们</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <h2><span class="no">1</span>适用范围</h2>
+    <p>本隐私政策适用于由 <strong>melosic 的工作室</strong>（以下简称"我们"）开发并在 TapTap 平台发行的休闲游戏<strong>《憋住》</strong>（以下简称"本游戏"）。</p>
+    <p>我们深知个人信息对你的重要性，并会尽力保护你的个人信息安全可靠。本政策说明我们在你使用本游戏时如何处理相关信息。</p>
+  </section>
+
+  <section id="s2">
+    <h2><span class="no">2</span>我们不收集的信息</h2>
+    <p>本游戏<strong>不收集</strong>以下任何信息：</p>
+    <ul class="no-collect">
+      <li>姓名、性别、年龄、身份证号等身份信息</li>
+      <li>手机号、邮箱、通讯地址</li>
+      <li>地理位置（GPS、基站、Wi-Fi 定位）</li>
+      <li>通讯录、短信、通话记录</li>
+      <li>相册、摄像头、麦克风内容</li>
+      <li>设备通讯标识（IMEI、MAC 地址等）</li>
+    </ul>
+    <div class="note">本游戏<strong>不申请</strong>任何系统敏感权限（相机、麦克风、通讯录、位置、存储读写等）。</div>
+  </section>
+
+  <section id="s3">
+    <h2><span class="no">3</span>我们使用的信息</h2>
+    <p>本游戏仅使用 TapTap 平台提供的<strong>匿名用户标识</strong>，用于以下用途：</p>
+    <ol class="steps">
+      <li><strong>排行榜</strong>：把你的最高分、今日挑战成绩与你自己的昵称展示在排行榜上；</li>
+      <li><strong>本地存档</strong>：在你的设备本地保存最高分、连续游玩天数、每日挑战记录、护盾领取状态等游戏进度；</li>
+      <li><strong>广告统计</strong>：记录激励视频的请求次数与成功次数，用于判断广告是否可用。</li>
+    </ol>
+    <p>上述信息不包含任何可直接识别你真实身份的内容，也<span class="hl">不会</span>用于用户画像、精准推送或跨应用追踪。</p>
+  </section>
+
+  <section id="s4">
+    <h2><span class="no">4</span>第三方服务</h2>
+    <p>本游戏运行在 TapTap 平台，使用 TapTap 提供的以下能力：</p>
+    <ul>
+      <li><strong>TapTap 账号与实名认证</strong>：由 TapTap 平台按其隐私政策处理；</li>
+      <li><strong>TapTap 广告服务</strong>：激励视频广告由 TapTap 广告平台提供，广告展示过程可能涉及设备信息，具体处理规则请参见 TapTap 的隐私政策；</li>
+      <li><strong>TapTap 云服务</strong>：排行榜与云存档数据存储于 TapTap 服务器。</li>
+    </ul>
+    <p>我们<span class="hl">不会</span>将任何信息出售、出租或分享给上述范围之外的第三方。</p>
+  </section>
+
+  <section id="s5">
+    <h2><span class="no">5</span>信息的存储与保护</h2>
+    <ul>
+      <li>本地存档保存在你的设备上，卸载游戏即删除；</li>
+      <li>排行榜数据保存在 TapTap 服务器，保存期限遵循 TapTap 平台规则；</li>
+      <li>我们采取合理的技术措施保护数据安全，但由于网络环境的复杂性，无法保证 100% 的安全。</li>
+    </ul>
+  </section>
+
+  <section id="s6">
+    <h2><span class="no">6</span>你的权利</h2>
+    <p>你可以随时：</p>
+    <ul class="yes">
+      <li><strong>清除本地数据</strong>：卸载本游戏，或在系统设置中清除应用数据；</li>
+      <li><strong>退出排行榜</strong>：不进行游戏即可不产生排行榜数据；已产生的数据可联系我们删除；</li>
+      <li><strong>咨询与投诉</strong>：通过 TapTap 游戏详情页的"开发者的话"或评论区联系我们。</li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <h2><span class="no">7</span>未成年人保护</h2>
+    <p>本游戏适龄提示为 <strong>8 周岁以上</strong>。若你是未满 14 周岁的儿童，请在监护人的陪同下阅读本政策并使用本游戏。我们不会主动收集儿童的个人信息。</p>
+  </section>
+
+  <section id="s8">
+    <h2><span class="no">8</span>政策更新</h2>
+    <p>若本政策发生变更，我们会在游戏更新说明中告知，并在本页面更新"最后更新"日期。重大变更会以显著方式提示。</p>
+  </section>
+
+  <section id="s9">
+    <h2><span class="no">9</span>联系我们</h2>
+    <ul>
+      <li>开发者：<strong>melosic 的工作室</strong></li>
+      <li>联系方式：TapTap《憋住》游戏详情页留言</li>
+      <li>回应时限：收到你的请求后 15 个工作日内答复</li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2026 melosic 的工作室 · 《憋住》<br>
+    本页面为《憋住》唯一有效的隐私政策发布地址
+  </footer>
+</div>
+</body>
+</html>
